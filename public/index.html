@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Multer File Upload</title>
+  </head>
+  <body>
+    <main>
+      <h1>File Upload</h1>
+
+      <section>
+        <h2>Upload one file</h2>
+        <form action="/upload/single" method="post" enctype="multipart/form-data">
+          <label for="single-file">Choose a file (maximum 5 MB):</label>
+          <input id="single-file" type="file" name="file" required>
+          <button type="submit">Upload file</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Upload multiple files</h2>
+        <form action="/upload/multiple" method="post" enctype="multipart/form-data">
+          <label for="multiple-files">Choose up to 10 files (maximum 5 MB each):</label>
+          <input id="multiple-files" type="file" name="files" multiple required>
+          <button type="submit">Upload files</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
